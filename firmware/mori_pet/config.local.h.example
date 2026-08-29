@@ -1,0 +1,50 @@
+#pragma once
+
+// Copy this file to config.local.h and fill in real values locally.
+// Do not commit config.local.h.
+
+#define WIFI_SSID "your-ssid"
+#define WIFI_PASSWORD "your-password"
+#define DEVICE_ID "mori-001"
+#define MINOR_PROTECTION true
+
+#define DASHSCOPE_API_KEY "your-dashscope-api-key"
+
+// Optional overrides. Leave these unchanged unless your hardware differs.
+#define DASHSCOPE_CHAT_URL "https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions"
+#define DASHSCOPE_TTS_URL "https://dashscope.aliyuncs.com/api/v1/services/aigc/multimodal-generation/generation"
+#define QWEN_ASR_MODEL "qwen3-asr-flash"
+#define QWEN_CHAT_MODEL "qwen-plus"
+#define QWEN_TTS_MODEL "qwen3-tts-instruct-flash"
+#define QWEN_TTS_VOICE "Maia"
+
+#define PIN_LCD_CS 44
+#define PIN_LCD_DC 43
+#define PIN_LCD_MOSI 47
+#define PIN_LCD_SCLK 21
+#define PIN_LCD_RST -1
+#define LCD_ROTATION 2
+#define LCD_INVERT true
+#define LCD_SPI_HZ 60000000UL
+#define UI_FRAME_MS 20
+
+#define PIN_CODEC_SCL 42
+#define PIN_CODEC_SDA 41
+#define PIN_I2S_BCLK 39
+#define PIN_I2S_LRCK 2
+#define PIN_I2S_DIN 40
+#define PIN_I2S_DOUT 38
+#define PIN_I2S_MCLK 46
+#define ES8311_ADDR 0x18
+#define AUDIO_SAMPLE_RATE 16000
+#define RECORD_MAX_SECONDS 8
+
+#define PIN_PA_ENABLE -1
+#define PA_ENABLE_LEVEL HIGH
+
+#define PIN_TALK_BUTTON 4
+#define BUTTON_ACTIVE_LOW true
+
+#define PIN_RGB_LED 48
+#define RGB_LED_COUNT 1
+#define RGB_LED_BRIGHTNESS 128
